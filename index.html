@@ -1,0 +1,305 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maximiliano Abel Ojeda · Analista de IA, automatización y Paid Media</title>
+<meta name="description" content="Portfolio de Maximiliano Abel Ojeda: automatización de procesos con IA y n8n, Paid Media orientado a ventas, desarrollo de apps y más de 10 años en marketing digital.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#14233C;--navy2:#1B2E4D;--teal:#2A8C93;--teal-d:#1C6E75;--teal-l:#8FD3D8;--ink:#1E2632;--muted:#5D6878;--line:#D9E1E8;--soft:#F1F5F7}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Inter,system-ui,sans-serif;color:var(--ink);line-height:1.55;background:#fff}
+a{color:var(--teal-d)}
+h1,h2,h3{font-family:'Space Grotesk',sans-serif;line-height:1.15;margin:0}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+/* nav */
+nav{position:sticky;top:0;z-index:10;background:rgba(20,35,60,.96);backdrop-filter:blur(6px)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+nav .brand{color:#fff;font-family:'Space Grotesk',sans-serif;font-weight:700;text-decoration:none}
+nav ul{display:flex;gap:22px;list-style:none;margin:0;padding:0}
+nav ul a{color:#D5DEE8;text-decoration:none;font-size:14px;font-weight:500}
+nav ul a:hover{color:var(--teal-l)}
+/* hero */
+.hero{background:var(--navy);color:#fff;padding:72px 0 64px;border-bottom:5px solid var(--teal)}
+.hero .wrap{display:grid;grid-template-columns:1fr 240px;gap:48px;align-items:center}
+.hero h1{font-size:52px;letter-spacing:-.01em}
+.hero .role{color:var(--teal-l);font-family:'Space Grotesk',sans-serif;font-size:21px;font-weight:600;margin:12px 0 18px}
+.hero p{color:#D5DEE8;font-size:17px;max-width:620px;margin:0 0 24px}
+.hero .meta{color:#B9C6D6;font-size:14px;margin-bottom:26px}
+.hero img{width:240px;height:240px;border-radius:50%;object-fit:cover;border:5px solid #7CC4C9}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;padding:11px 20px;border-radius:8px;font-weight:600;font-size:15px;text-decoration:none}
+.btn.primary{background:var(--teal);color:#fff}
+.btn.primary:hover{background:var(--teal-d)}
+.btn.ghost{border:1.5px solid #7CC4C9;color:#fff}
+.btn.ghost:hover{background:rgba(143,211,216,.12)}
+/* sections */
+section{padding:72px 0}
+section.alt{background:var(--soft)}
+.kicker{color:var(--teal-d);font-weight:700;font-size:13px;letter-spacing:.12em;text-transform:uppercase;margin-bottom:8px}
+h2{font-size:34px;color:var(--navy);margin-bottom:12px}
+.lead{color:var(--muted);font-size:17px;max-width:720px;margin:0 0 36px}
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.stat{background:#fff;border-radius:10px;border-top:4px solid var(--teal);padding:22px 20px;box-shadow:0 1px 3px rgba(20,35,60,.08)}
+.stat b{display:block;font-family:'Space Grotesk',sans-serif;font-size:30px;color:var(--teal-d);line-height:1.1;margin-bottom:8px}
+.stat span{font-size:14px;color:var(--ink)}
+/* filters */
+.filters{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:28px}
+.filters button{font:inherit;font-size:14px;font-weight:600;padding:8px 16px;border-radius:999px;border:1.5px solid var(--line);background:#fff;color:var(--navy);cursor:pointer}
+.filters button[aria-pressed="true"]{background:var(--navy);border-color:var(--navy);color:#fff}
+/* cases */
+.cases{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.case{border:1px solid var(--line);border-radius:12px;padding:26px;display:flex;flex-direction:column;gap:12px;background:#fff}
+.case[hidden]{display:none}
+.case .top{display:flex;justify-content:space-between;gap:12px;align-items:baseline}
+.case .cat{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--teal-d)}
+.case .year{font-size:13px;color:var(--muted);white-space:nowrap}
+.case h3{font-size:22px;color:var(--navy)}
+.case .result{background:var(--soft);border-left:4px solid var(--teal);border-radius:6px;padding:12px 14px;font-weight:600;color:var(--navy)}
+.case dl{margin:0;display:grid;gap:8px}
+.case dt{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+.case dd{margin:0;font-size:15px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:6px}
+.tags span{font-size:12.5px;background:#E6F3F4;color:var(--teal-d);padding:4px 10px;border-radius:999px;font-weight:600}
+.case .link{font-weight:600;font-size:14px}
+/* timeline */
+.timeline{list-style:none;margin:0;padding:0;border-left:3px solid var(--line)}
+.timeline li{position:relative;padding:0 0 28px 28px}
+.timeline li::before{content:"";position:absolute;left:-9px;top:5px;width:15px;height:15px;border-radius:50%;background:var(--teal);border:3px solid #fff;box-shadow:0 0 0 1px var(--teal)}
+.timeline .when{font-size:13px;font-weight:700;color:var(--teal-d)}
+.timeline h3{font-size:19px;color:var(--navy);margin:2px 0 4px}
+.timeline p{margin:0;color:var(--muted);font-size:15px}
+/* skills */
+.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.skill{background:#fff;border-radius:10px;padding:20px;border:1px solid var(--line)}
+.skill h3{font-size:16px;color:var(--navy);margin-bottom:8px}
+.skill p{margin:0;font-size:14.5px;color:var(--muted)}
+/* contact */
+.contact{background:var(--navy);color:#fff;text-align:center}
+.contact h2{color:#fff}
+.contact .lead{color:#D5DEE8;margin:0 auto 28px}
+.contact .btns{justify-content:center}
+footer{background:#0E1A2E;color:#8A99AE;font-size:13px;text-align:center;padding:20px}
+@media (max-width:860px){
+  nav ul{display:none}
+  .hero .wrap{grid-template-columns:1fr;text-align:left}
+  .hero img{width:150px;height:150px;order:-1}
+  .hero h1{font-size:38px}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .stat b{font-size:23px}
+  h2{font-size:28px}
+  .cases,.skills{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<nav><div class="wrap">
+  <a class="brand" href="#inicio">Maximiliano Ojeda</a>
+  <ul>
+    <li><a href="#resultados">Resultados</a></li>
+    <li><a href="#casos">Casos</a></li>
+    <li><a href="#trayectoria">Trayectoria</a></li>
+    <li><a href="#habilidades">Habilidades</a></li>
+    <li><a href="#contacto">Contacto</a></li>
+  </ul>
+</div></nav>
+
+<header class="hero" id="inicio"><div class="wrap">
+  <div>
+    <h1>Maximiliano Abel Ojeda</h1>
+    <div class="role">Analista de IA · Automatización de procesos · Paid Media</div>
+    <p>Analizo cómo trabaja un negocio para decidir qué conviene automatizar y con qué herramienta: IA por API, cuidando el costo, o flujos en n8n sobre servidor propio. Más de 10 años en marketing digital, con campañas que se miden en ventas.</p>
+    <div class="meta">Las Heras, Mendoza, Argentina (GMT-3) · Remoto o híbrido · Jornada de 6 u 8 h</div>
+    <div class="btns">
+      <a class="btn primary" href="#casos">Ver casos</a>
+      <a class="btn ghost" href="https://github.com/AOprofesional/AOprofesional/blob/main/CV_Maximiliano_Abel_Ojeda.pdf">Descargar CV</a>
+      <a class="btn ghost" href="https://www.linkedin.com/in/maximiliano-abel-ojeda-067508405">LinkedIn</a>
+    </div>
+  </div>
+  <img src="foto.jpg" alt="Foto de Maximiliano Abel Ojeda">
+</div></header>
+
+<section class="alt" id="resultados"><div class="wrap">
+  <div class="kicker">Resultados</div>
+  <h2>Números de proyectos reales</h2>
+  <p class="lead">Cada caso tiene un resultado medible: ventas, reservas o tiempo liberado para el dueño del negocio.</p>
+  <div class="stats">
+    <div class="stat"><b>ARS 15–30 M</b><span>por mes en reservas para Cabañas El Challao, con un ROAS de 5 a 10x en Meta Ads.</span></div>
+    <div class="stat"><b>USD 9.000</b><span>en ventas para Gabina Llalén Fotografía (EE. UU.) con Paid Media y seguimiento por WhatsApp.</span></div>
+    <div class="stat"><b>9 autos 0 km</b><span>vendidos en un mes para un asesor de planes de ahorro, con ≈ ARS 3,5 M de ganancia neta.</span></div>
+    <div class="stat"><b>5 a 10 / día</b><span>reservas que un bot con IA y n8n dejó de cargar a mano.</span></div>
+  </div>
+</div></section>
+
+<section id="casos"><div class="wrap">
+  <div class="kicker">Casos</div>
+  <h2>Trabajos destacados</h2>
+  <p class="lead">Qué problema había, qué hice y qué cambió. Filtrá por área.</p>
+  <div class="filters" role="group" aria-label="Filtrar casos">
+    <button aria-pressed="true" data-f="todos">Todos</button>
+    <button aria-pressed="false" data-f="ia">IA y automatización</button>
+    <button aria-pressed="false" data-f="paid">Paid Media</button>
+    <button aria-pressed="false" data-f="dev">Desarrollo</button>
+  </div>
+  <div class="cases">
+
+    <article class="case" data-c="ia paid">
+      <div class="top"><span class="cat">IA + Paid Media</span><span class="year">6 meses</span></div>
+      <h3>Cabañas El Challao, Uspallata</h3>
+      <div class="result">ARS 15–30 M por mes en reservas, hasta ARS 50 M en temporada alta (ROAS 5–10x).</div>
+      <dl>
+        <dt>Problema</dt><dd>El dueño cargaba a mano entre 5 y 10 reservas por día y avisaba él mismo al equipo.</dd>
+        <dt>Qué hice</dt><dd>Un bot con IA y flujos en n8n que registran las reservas y avisan al encargado y a los empleados. Campañas de Meta Ads a WhatsApp con ARS 100.000 por día de inversión; 2 operadores cerraban las reservas. También el sitio web.</dd>
+      </dl>
+      <div class="tags"><span>n8n</span><span>IA conversacional</span><span>Meta Ads</span><span>WhatsApp</span></div>
+    </article>
+
+    <article class="case" data-c="paid">
+      <div class="top"><span class="cat">Paid Media</span><span class="year">EE. UU.</span></div>
+      <h3>Gabina Llalén Fotografía</h3>
+      <div class="result">USD 9.000 en ventas.</div>
+      <dl>
+        <dt>Problema</dt><dd>Una fotógrafa en Estados Unidos que necesitaba convertir consultas en sesiones vendidas.</dd>
+        <dt>Qué hice</dt><dd>Campañas de Paid Media orientadas a ventas y una estrategia de seguimiento de los mensajes de WhatsApp para cerrar cada cliente.</dd>
+      </dl>
+      <div class="tags"><span>Meta Ads</span><span>WhatsApp</span><span>Estrategia de ventas</span></div>
+    </article>
+
+    <article class="case" data-c="paid">
+      <div class="top"><span class="cat">Paid Media</span><span class="year">1 mes</span></div>
+      <h3>Martín Núñez · Planes de ahorro 0 km</h3>
+      <div class="result">9 autos 0 km vendidos en un mes y ≈ ARS 3,5 M de ganancia neta para el asesor.</div>
+      <dl>
+        <dt>Problema</dt><dd>Un asesor de planes de ahorro que necesitaba consultas calificadas para vender autos 0 km.</dd>
+        <dt>Qué hice</dt><dd>Campañas de venta en Meta Ads y una sesión de grabación programada para el contenido de los anuncios.</dd>
+      </dl>
+      <div class="tags"><span>Meta Ads</span><span>Producción de contenido</span><span>Embudos</span></div>
+    </article>
+
+    <article class="case" data-c="dev">
+      <div class="top"><span class="cat">Desarrollo</span><span class="year">2026</span></div>
+      <h3>Triex · WebApp de gestión (PWA)</h3>
+      <div class="result">App instalable en Android, entregada en versión beta.</div>
+      <dl>
+        <dt>Problema</dt><dd>Una agencia de turismo que necesitaba centralizar vouchers, itinerarios y la atención de sus pasajeros.</dd>
+        <dt>Qué hice</dt><dd>Todo el ciclo: relevamiento, desarrollo, testeo y entrega. Portal del pasajero, panel de administración y operadores, programa de puntos y notificaciones push.</dd>
+      </dl>
+      <div class="tags"><span>Antigravity</span><span>React</span><span>TypeScript</span><span>Supabase</span><span>Docker</span><span>Playwright</span><span>Vitest</span></div>
+      <a class="link" href="https://github.com/AOprofesional/WebAppTriex">Ver repositorio en GitHub →</a>
+    </article>
+
+    <article class="case" data-c="ia dev">
+      <div class="top"><span class="cat">IA + Desarrollo</span><span class="year">2026</span></div>
+      <h3>Sistema CEM</h3>
+      <div class="result">La operación diaria de la agencia, manejada en lenguaje natural.</div>
+      <dl>
+        <dt>Problema</dt><dd>Clientes, tareas, contenidos y reportes repartidos en distintas herramientas.</dd>
+        <dt>Qué hice</dt><dd>Una plataforma propia de gestión para agencias de marketing, conectada a Claude por MCP, con skills de IA para auditar campañas de Meta Ads y armar reportes.</dd>
+      </dl>
+      <div class="tags"><span>Claude</span><span>MCP</span><span>Skills de IA</span><span>n8n</span></div>
+    </article>
+
+    <article class="case" data-c="ia">
+      <div class="top"><span class="cat">IA y automatización</span><span class="year">2025</span></div>
+      <h3>KeyWord · Agencia de marketing</h3>
+      <div class="result">Los dueños liberaron tiempo operativo para decisiones de negocio.</div>
+      <dl>
+        <dt>Problema</dt><dd>Un equipo de 12 personas y 10 clientes coordinado a mano por grupos de WhatsApp.</dd>
+        <dt>Qué hice</dt><dd>Como Project Manager, automaticé con n8n el community management y la gestión de clientes: grupos de WhatsApp y gestor de tareas.</dd>
+      </dl>
+      <div class="tags"><span>n8n</span><span>WhatsApp</span><span>Gestión de proyectos</span></div>
+    </article>
+
+    <article class="case" data-c="dev">
+      <div class="top"><span class="cat">Desarrollo</span><span class="year">2026</span></div>
+      <h3>Dashboard de Instagram</h3>
+      <div class="result">Métricas, comentarios y mensajes directos en un solo panel.</div>
+      <dl>
+        <dt>Qué hice</dt><dd>Un dashboard propio conectado a la API oficial de Instagram (Graph API de Meta), con la app de Meta creada y configurada.</dd>
+      </dl>
+      <div class="tags"><span>Instagram Graph API</span><span>Meta for Developers</span></div>
+    </article>
+
+    <article class="case" data-c="ia dev">
+      <div class="top"><span class="cat">Infraestructura</span><span class="year">2026</span></div>
+      <h3>Servidor Linux con Debian 13</h3>
+      <div class="result">Servidor propio para edición de video y automatizaciones.</div>
+      <dl>
+        <dt>Qué hice</dt><dd>Montaje y configuración de un servidor con Debian 13 para editar video y correr n8n self-hosted, con acceso remoto.</dd>
+      </dl>
+      <div class="tags"><span>Debian 13</span><span>n8n self-hosted</span><span>Linux</span></div>
+    </article>
+
+    <article class="case" data-c="ia">
+      <div class="top"><span class="cat">IA y automatización</span><span class="year">Chatbot</span></div>
+      <h3>Chatbot de atención con Kommo CRM</h3>
+      <div class="result">Consultas respondidas y leads seguidos de forma automática.</div>
+      <dl>
+        <dt>Qué hice</dt><dd>Integración de Kommo CRM con n8n para responder consultas y hacer el seguimiento de cada lead.</dd>
+      </dl>
+      <div class="tags"><span>Kommo CRM</span><span>n8n</span><span>Chatbots</span></div>
+    </article>
+
+  </div>
+</div></section>
+
+<section class="alt" id="trayectoria"><div class="wrap">
+  <div class="kicker">Trayectoria</div>
+  <h2>Más de 10 años en marketing digital</h2>
+  <p class="lead">De las campañas y las webs para agencias a la automatización con IA.</p>
+  <ol class="timeline">
+    <li><div class="when">2026 – Actualidad</div><h3>CEM – Laboratorio de Soluciones Creativas · Fundador</h3><p>Automatizaciones con IA y n8n, Meta Ads orientado a ventas para pymes de Argentina y clientes en Estados Unidos, diagnósticos de marca, identidad visual y desarrollo web.</p></li>
+    <li><div class="when">2025</div><h3>BlackLion · Analista E-commerce / Optimización Digital</h3><p>Catálogo de productos, política de precios, métricas, análisis del funnel y mejoras de UX y conversión.</p></li>
+    <li><div class="when">2025</div><h3>KeyWord · Project Manager</h3><p>Equipo de 12 personas y 10 clientes; automatización de procesos con n8n.</p></li>
+    <li><div class="when">2025</div><h3>Freelance · Gestión y desarrollo de e-commerce</h3><p>Tiendas en WooCommerce y Tienda Nube con CRM, automatizaciones y medios de pago.</p></li>
+    <li><div class="when">2024</div><h3>La Brújula · Estrategia de conversión y funnels</h3><p>Embudo de ventas por WhatsApp con campañas automatizadas en ManyChat.</p></li>
+    <li><div class="when">2021 – 2022</div><h3>Agencias KeyWord · Pólvora · Grupo Alegre · Fundación Empowerment</h3><p>Campañas en Meta Ads y Google Ads, webs para inmobiliarias y estrategia de ventas para infoproductos.</p></li>
+    <li><div class="when">Formación</div><h3>Técnico en Desarrollo de Software (UNCuyo) · Técnico Superior en Marketing (Universidad de La Punta)</h3><p>Además: Coach Organizacional y Coach Psicológico Integral (Fundación Universitas), Marketing de Afiliados (Academia BeMaster).</p></li>
+  </ol>
+</div></section>
+
+<section id="habilidades"><div class="wrap">
+  <div class="kicker">Habilidades</div>
+  <h2>Herramientas con las que trabajo</h2>
+  <p class="lead">Elijo la herramienta según el proceso y el costo, no al revés.</p>
+  <div class="skills">
+    <div class="skill"><h3>IA y automatización</h3><p>n8n self-hosted, agentes de IA y chatbots, Claude (Skills, MCP, Projects), prompt engineering, ManyChat, Kommo CRM.</p></div>
+    <div class="skill"><h3>Desarrollo</h3><p>Antigravity, React, TypeScript, APIs con IA, Stitch de Google, Lovable, Firebase Studio, HTML, CSS, JavaScript, PHP, Git y GitHub.</p></div>
+    <div class="skill"><h3>Infraestructura y datos</h3><p>VPS, Docker, Linux (Debian 13), Supabase, MySQL, Google Looker Studio.</p></div>
+    <div class="skill"><h3>Testing</h3><p>Playwright para pruebas de punta a punta, Vitest y Testing Library.</p></div>
+    <div class="skill"><h3>Paid Media y e-commerce</h3><p>Meta Ads, Google Ads, embudos TOFU/MOFU/BOFU, CRO, WordPress, WooCommerce, Tienda Nube.</p></div>
+    <div class="skill"><h3>Análisis</h3><p>Procesos y sistemas, diagnóstico organizacional, costos de IA, Google Analytics, Microsoft Clarity.</p></div>
+  </div>
+</div></section>
+
+<section class="contact" id="contacto"><div class="wrap">
+  <h2>¿Hablamos?</h2>
+  <p class="lead">Busco sumarme a un equipo como Analista de IA, en modalidad remota o híbrida, con una jornada de 6 u 8 horas.</p>
+  <div class="btns">
+    <a class="btn primary" href="mailto:aoprofesional09@gmail.com">aoprofesional09@gmail.com</a>
+    <a class="btn ghost" href="https://www.linkedin.com/in/maximiliano-abel-ojeda-067508405">LinkedIn</a>
+    <a class="btn ghost" href="https://github.com/AOprofesional">GitHub</a>
+  </div>
+</div></section>
+
+<footer>© 2026 Maximiliano Abel Ojeda · Las Heras, Mendoza, Argentina</footer>
+
+<script>
+document.querySelectorAll('.filters button').forEach(function(b){
+  b.addEventListener('click',function(){
+    var f=b.dataset.f;
+    document.querySelectorAll('.filters button').forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});
+    document.querySelectorAll('.case').forEach(function(c){
+      c.hidden = f!=='todos' && c.dataset.c.split(' ').indexOf(f)<0;
+    });
+  });
+});
+</script>
+</body>
+</html>
